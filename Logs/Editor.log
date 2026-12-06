@@ -1,0 +1,581 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 6260)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 17132)
+VBCSCompiler prewarm took 68.57 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ladei" at "2026-12-06T17:12:30.4426009Z"
+Built from '6000.6/staging' branch; Version is '6000.6.9f1 (8c45277fb9c5) revision 9192743'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'pt' Physical Memory: 16305 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-06T17:12:30Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 6888, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              9875d0ee87f14c959c80f4f7b046154e
+  Correlation Id:          d3ba11b35dd60b5dbc45690fbb8ef1cd
+  External correlation Id: 1752969161264291381
+  Machine Id:              H6Tgv19uJk+k47oWhrHjvHgMEvo=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-ladei" (connect: 0.00s, validation: 0.01s, handshake: 0.39s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ladei-notifications" at "2026-12-06T17:12:30.8395646Z"
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token P1mG17-Ia7...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 4674285406070-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.42s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Unity.exe
+-projectpath
+C:\Users\ladei\Aprendendo 2
+-acceptSoftwareTermsForThisRunOnly
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-licensingIpc
+LicenseClient-ladei
+-hubSessionId
+ad12a565-b4db-4cca-b8e6-8a8c2be9dd58
+-accessToken
+P1mG17-Ia7Oxz1L2jIs3BAT28oIVGB7oNfU8CCwSMtA004f
+Successfully changed project path to: C:\Users\ladei\Aprendendo 2
+C:/Users/ladei/Aprendendo 2
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [2740]  Target information:
+
+Player connection [2740]  * "[IP] 192.168.0.12 [Port] 55504 [Flags] 2 [Guid] 535935266 [EditorId] 535935266 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-PONR050) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [2740] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [2740] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-5248" after 0.7 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 34408ecbe1d8b4f288072197b6b57140
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/ladei/Aprendendo 2Unity Data Store running and initialised
+Refreshing native plugins compatible for Editor in 3.51 ms, found 0 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.9f1 (8c45277fb9c5)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/ladei/Aprendendo 2/Assets
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA GeForce GTX 1650
+[D3D12 Device Filter] Driver Version: 32.0.16.2101
+[D3D12 Device Filter] Feature Level: 12.1
+[D3D12 Device Filter] Graphics Memory: 3935 MB
+[D3D12 Device Filter] Processor Count: 4
+[D3D12 Device Filter] Device Type: Discrete
+[D3D12 Device Filter] D3D12 API denied by user filter: {"Processor Count Comparator": Less Than Or Equal To"Processor Count": "4", "Device Type:": Do Not Care}
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1650 (ID=0x1f82)
+    Vendor:   NVIDIA
+    VRAM:     3935 MB
+    Driver:   32.0.16.2101
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56248
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.837321 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.525 seconds
+Domain Reload Profiling: 8577ms
+	BeginReloadAssembly (611ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (386ms)
+	initialDomainReloadingComplete (1281ms)
+	LoadAllAssembliesAndSetupDomain (2759ms)
+		LoadAssemblies (589ms)
+		TypeCache.Refresh (2576ms)
+			TypeCache.ScanAssembly (2176ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (3528ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (437ms)
+			ProcessInitializeOnLoadAttributes (199ms)
+			ProcessInitializeOnLoadMethodAttributes (1630ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 71 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.2d.animation@16.0.1 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.2d.animation@899988b542b9)
+    com.unity.2d.aseprite@6.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.2d.aseprite@ab909e3e9b5f)
+    com.unity.2d.psdimporter@15.0.1 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.2d.psdimporter@e02a9153d8d9)
+    com.unity.2d.spriteshape@16.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.2d.spriteshape@42798c9d35d3)
+    com.unity.2d.tilemap.extras@9.0.1 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.2d.tilemap.extras@9446f3c60919)
+    com.unity.2d.tooling@4.0.1 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.2d.tooling@4e93af4036ee)
+    com.unity.collab-proxy@2.14.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96)
+    com.unity.ide.rider@3.1.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.ide.rider@570989d4a882)
+    com.unity.ide.visualstudio@2.0.26 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.20.1 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.inputsystem@2436e68c60c4)
+    com.unity.learn.iet-framework@6.0.7 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.learn.iet-framework@96330db47073)
+    com.unity.visualscripting@1.9.13 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.visualscripting@f7fc8a0b602c)
+    com.unity.settings-manager@2.1.1 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.settings-manager@0b8638c5ce86)
+    com.unity.2d.common@15.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.2d.common@b779c433ed47)
+    com.unity.searcher@4.9.5 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.2d.sprite@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.2d.sprite@752945c75a6f)
+    com.unity.2d.tilemap@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.2d.tilemap@f4c7bd71ac8a)
+    com.unity.render-pipelines.universal@17.6.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.render-pipelines.universal@2a6014b851d8)
+    com.unity.test-framework@1.8.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.test-framework@01a8b42f9cf6)
+    com.unity.timeline@6.6.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.timeline@da5138fccaf6)
+    com.unity.ugui@2.6.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.ugui@ff4f88904a57)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.render-pipelines.core@77e675a23c5f)
+    com.unity.shadergraph@17.6.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.shadergraph@807b608040c3)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.editorcoroutines@6.6.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.editorcoroutines@8cd72baa102a)
+    com.unity.mathematics@1.4.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.collections@6.6.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.collections@c70d71c1212e)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.test-framework.performance@6.6.0 (location: C:\Users\ladei\Aprendendo 2\Library\PackageCache\com.unity.test-framework.performance@816c370aad5b)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.05 seconds
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/ladei/Aprendendo 2
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+ExitCode: 0 Duration: 1s740ms
+[ 977/1275  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (1.61 seconds), 1 items updated, 1275 evaluated
+AssetDatabase: script compilation time: 3.816895s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 158.63 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.921 seconds
+Domain Reload Profiling: 6677ms
+	BeginReloadAssembly (745ms)
+		DisableScriptedObjects (84ms)
+		CreateAndSetChildDomain (233ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (45ms)
+	initialDomainReloadingComplete (204ms)
+	LoadAllAssembliesAndSetupDomain (3741ms)
+		LoadAssemblies (2889ms)
+		TypeCache.Refresh (635ms)
+			TypeCache.ScanAssembly (607ms)
+		AnalyzeDomain (171ms)
+			BuildScriptInfoCaches (151ms)
+			ResolveRequiredComponents (15ms)
+	FinalizeReload (1923ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (200ms)
+			ProcessInitializeOnLoadAttributes (652ms)
+			ProcessInitializeOnLoadMethodAttributes (503ms)
+			AfterProcessingInitializeOnLoad (14ms)
+		AwakeInstancesAfterBackupRestoration (36ms)
+Starting new worker id: 0 with log in C:/Users/ladei/Aprendendo 2/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=23ba7c817459c1d47a49b02980cf12a0): Total: 24.619 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=15511 ms
+		Asset DB Callback time: managed=70 ms, native=88 ms
+		Scripting: domain reloads=1, domain reload time=5003 ms, compile time=3820 ms, other=125 ms
+		Project Asset Count: scripts=1769, non-scripts=3787
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 90.747ms
+	ApplyChangesToAssetFolders: 0.751ms
+	Scan: 745.999ms
+	Collect global state as custom dependencies: 33.710ms
+	CategorizeScriptCompilationAssets: 2698.965ms
+	ProcessAssetsWithTransientArtifactChanges: 164.514ms
+	CategorizeAssets: 115.953ms
+	CompileScripts: 3819.560ms
+	ImportOutOfDateAssets: 2133.918ms (2119.552ms without children)
+		ReloadNativeAssets: 0.289ms
+		UnloadImportedAssets: 2.847ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.604ms
+		ImportSchedulerStart: 9.621ms
+	PostProcessAllAssets: 70.496ms
+		MonoPostProcessAllAssets: 70.426ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 28.020ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 9.629ms
+			SyncVS.PostprocessSyncProject 4.178ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 3.709ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.215ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.063ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.768ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.429ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.354ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.272ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.246ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.228ms
+	UnloadStreamsBegin: 3.906ms
+	PersistCurrentRevisions: 0.524ms
+	GenerateScriptTypeHashes: 4.484ms
+	GenerateScriptTypeSerializationHashes: 7.567ms
+	Untracked: 14706.260ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Scanning for USB devices : 15.350ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Aprendendo 2
+Unloading 29 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/MenuPrincipal.unity'
+	Deserialize:            61.617 ms
+	Integration:            546.115 ms
+	Integration of assets:  2.919 ms
+	Thread Wait Time:       0.396 ms
+	Total Operation Time:   611.047 ms
+Unloading 7636 unused Assets / (5.7 MB). Loaded Objects now: 9169.
+Memory consumption went from 459.2 MB to 453.5 MB.
+Total: 26.594800 ms (FindLiveObjects: 2.225700 ms CreateObjectMapping: 1.410600 ms MarkObjects: 17.785900 ms  DeleteObjects: 4.251000 ms)
+
+[LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
+Worker ready: AssetImportWorkerHW0 0
+[LAYOUT] About to save layout C:\Users\ladei\Aprendendo 2\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/ladei/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+This project uses Input Manager, which is marked for deprecation. To manage input in your project, use the <a href="https://docs.unity3d.com/Packages/com.unity.inputsystem@latest">Input System package</a> instead.
+<RI> Initializing input.
+Using Windows.Gaming.Input
+<RI> Input initialized.
+[Project] Loading completed in 53.000 seconds
+	Project init time: 				49.041 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.683 seconds
+		Asset Database init time: 		1.362 seconds
+		Global illumination init time: 	0.019 seconds
+		Assemblies load time: 			16.094 seconds
+		Unity extensions init time: 	0.071 seconds
+		Asset Database refresh time: 	24.620 seconds
+	Scene opening time: 			3.447 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1796577203345,"processId":5248,"projectLoad":52.999824,"projectInit":49.0410856,"templateInit":0.0,"packageManagerInit":0.6832837,"assetDatabaseInit":1.3618954,"globalIlluminationInit":0.0185752,"assembliesLoad":16.0941661,"unityExtensionsInit":0.0705488,"assetDatabaseRefresh":24.6202456,"sceneOpening":3.446622}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1796577203347,"processId":5248,"editorVersion":"6000.6.9f1 (8c45277fb9c5)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+Reloading assemblies due to reload request.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.50 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  7.613 seconds
+Domain Reload Profiling: 10264ms
+	BeginReloadAssembly (1374ms)
+		DisableScriptedObjects (256ms)
+		CreateAndSetChildDomain (645ms)
+	RebuildCommonClasses (54ms)
+	RebuildNativeTypeToScriptingClass (101ms)
+	initialDomainReloadingComplete (269ms)
+	LoadAllAssembliesAndSetupDomain (853ms)
+		LoadAssemblies (415ms)
+		TypeCache.Refresh (14ms)
+		AnalyzeDomain (69ms)
+			ResolveRequiredComponents (60ms)
+	FinalizeReload (7614ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (758ms)
+			ProcessInitializeOnLoadAttributes (2687ms)
+			ProcessInitializeOnLoadMethodAttributes (511ms)
+			AfterProcessingInitializeOnLoad (35ms)
+			EditorAssembliesLoaded (13ms)
+		AwakeInstancesAfterBackupRestoration (2556ms)
+No restricted APIs configured; Validation skipped.
+Checking 18 assemblies for restricted APIs found 0 usage(s) in 5 ms
+Refreshing native plugins compatible for Editor in 2.60 ms, found 5 plugins.
+
+Asset Pipeline Refresh (id=7a1a6a16514561046ba69593c4a32db2): Total: 13.891 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=8497 ms
+		Asset DB Callback time: managed=1991 ms, native=655 ms
+		Scripting: domain reloads=1, domain reload time=2743 ms, compile time=3 ms, other=0 ms
+		Project Asset Count: scripts=1769, non-scripts=3787
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 2.350ms
+	ApplyChangesToAssetFolders: 0.373ms
+	Collect global state as custom dependencies: 3.808ms
+	ProcessAssetsWithTransientArtifactChanges: 524.221ms
+	CategorizeAssets: 149.661ms
+	CompileScripts: 2.603ms
+	ImportOutOfDateAssets: 7636.022ms (7629.492ms without children)
+		CollectScriptTypesHashes: 2.079ms
+		ReloadNativeAssets: 2.225ms
+		UnloadImportedAssets: 2.009ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.993ms
+		ImportSchedulerStart: 0.269ms
+	PostProcessAllAssets: 2634.502ms
+		AssemblyValidation.PostprocessAllAssets 88.610ms
+		PostProcessCallbackCreateDeferredMaterials 55.895ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 32.856ms
+		PostprocessAssetsUpdateCachedIcon 29.053ms
+		ShaderAssetModifiedCallback 22.285ms
+		ComputeShaderImportPostprocess 19.842ms
+		RaytracingShaderImportPostprocess 18.465ms
+		SpeedTreeImporter.PostprocessAllAssets 16.376ms
+		BlockShaderImporter.PostprocessAllAssets 6.818ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 6.612ms
+		XRBuildSystem.XRAssetImported 0.952ms
+		VCAutoAddAssetPostprocess 0.309ms
+		MonoPostProcessAllAssets: 1986.476ms
+			SyncVS.PostprocessSyncProject 639.245ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 396.108ms
+			AssetPostprocessor.OnPostprocessAllAssets 216.325ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 103.687ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 87.336ms
+			AssetChangedListener.OnPostprocessAllAssets 86.651ms
+			PostProcessor.OnPostprocessAllAssets 82.954ms
+			MaterialPostprocessor.OnPostprocessAllAssets 77.761ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 72.436ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 37.700ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 34.715ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 13.330ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 10.296ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 7.975ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 4.382ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 3.039ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.287ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.171ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.944ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.939ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.808ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.754ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.749ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.651ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.576ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.571ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.495ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.480ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.420ms
+			AssetEvents.OnPostprocessAllAssets 0.396ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.365ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.219ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.209ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.206ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.199ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.192ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.180ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.142ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.137ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.116ms
+			AssetProcessor.OnPostprocessAllAssets 0.102ms
+	PostAssetChangesProfiler: 12.381ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.374ms
+	UnloadStreamsBegin: 4.685ms
+	PersistCurrentRevisions: 0.287ms
+	GenerateScriptTypeHashes: 6.389ms
+	GenerateScriptTypeSerializationHashes: 11.729ms
+	Untracked: 2868.806ms
+
+Created GICache directory at C:/Users/ladei/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.061s, timestamps: [55.402 - 55.463]
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "P1mG17-I"... (expires: 2026-12-06T19:10:45Z)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+UPID Received '07eff664-2429-4f05-acc4-72cdfa1500ee'.
+[Licensing::Client] Successfully resolved entitlement details
+TrimDiskCacheJob: Current cache size 0mb
+Asset Pipeline Refresh (id=80ff3d18fe409aa4c981ab61399dfb72): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Asset Pipeline Refresh (id=ab63b179515adb74da6c534c02b5e42d): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Opening scene 'Assets/Scenes/Fase1.unity'
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/Fase1.unity'
+	Deserialize:            15.492 ms
+	Integration:            60.155 ms
+	Integration of assets:  0.004 ms
+	Thread Wait Time:       0.046 ms
+	Total Operation Time:   75.697 ms
+Unloading 6930 unused Assets / (19.9 MB). Loaded Objects now: 10546.
+Memory consumption went from 0.64 GB to 0.62 GB.
+Total: 37.323500 ms (FindLiveObjects: 1.856400 ms CreateObjectMapping: 1.236600 ms MarkObjects: 27.683100 ms  DeleteObjects: 6.220900 ms)
+
+Opening scene 'Assets/Scenes/MenuPrincipal.unity'
+Unloading 40 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/MenuPrincipal.unity'
+	Deserialize:            9.831 ms
+	Integration:            33.012 ms
+	Integration of assets:  2.758 ms
+	Thread Wait Time:       0.020 ms
+	Total Operation Time:   45.621 ms
+Unloading 51 unused Assets / (313.6 KB). Loaded Objects now: 10624.
+Memory consumption went from 0.63 GB to 0.63 GB.
+Total: 35.075100 ms (FindLiveObjects: 1.314300 ms CreateObjectMapping: 0.606800 ms MarkObjects: 32.682100 ms  DeleteObjects: 0.135300 ms)
+
+Asset Pipeline Refresh (id=674f10b7d8771044bb6442da212fbdf9): Total: 0.028 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=fbe2b2e223de44246bd73f906c8d1ef7): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+MonoPathRemapper: Attempts to remap: 58040; Successful remaps: 24380
+Serialized file version minimum: 23, current 23
+[LAYOUT] About to save layout C:\Users\ladei\Aprendendo 2\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/ladei/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: 'ad6ca2034549a8dd6f88c2e2fb528c97') in 0.008 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=1aedbe56ae62f321fe459982db2fa012 StaticDependenciesID=e9a43e809c5953780a851aff477bfce8 
+Refreshing native plugins compatible for Editor in 2.31 ms, found 5 plugins.
+Asset Pipeline Refresh (id=b6a0a181ab260884c874e718c268c732): Total: 0.040 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-ladei-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-ladei channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 0000000000002518, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000022AC, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000002518, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000022AC, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3868
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796577491691,"processId":5248,"allocatedMemory":21570112,"memoryLabels":[{"Default":210934},{"Permanent":15516},{"NewDelete":74849},{"Thread":4198024},{"Manager":817373},{"VertexData":8},{"Geometry":824},{"Shader":855500},{"Material":132},{"TextureCache":1824},{"GfxDevice":55968},{"Animation":17320},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":19424},{"Input":45280},{"JobScheduler":264},{"TextLib":12402},{"Mono":48},{"MonoCode":320},{"ScriptingNativeRuntime":1327624},{"BaseObject":50192},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":28192},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":322372},{"StaticString":3808},{"Utility":2673338},{"PoolAlloc":2408},{"AI":80},{"TypeTree":401509},{"ScriptManager":19032},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"CloudService":7584},{"WebRequest":5570},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":1872},{"Camera":729},{"Secure":265},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14536},{"Identifiers":7152},{"EntityIdStore":33088},{"Gui":268098},{"EditorUtility":683058},{"VersionControl":8},{"Undo":931},{"AssetDatabase":8903106},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36918},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":260},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3600},{"Windowing":456},{"Licensing":12949},{"AssetReference":32},{"IPCStream":32}]}
